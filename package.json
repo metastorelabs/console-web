@@ -30,7 +30,7 @@
     "eslint": "8.43.0",
     "eslint-config-next": "13.4.7",
     "framer-motion": "^10.16.0",
-    "next": "13.4.17",
+    "next": "14.2.32",
     "postcss": "8.4.24",
     "re-resizable": "^6.9.11",
     "react": "18.2.0",
